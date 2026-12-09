@@ -35,7 +35,7 @@
 }
 
 .header::before {
-  top: 25px;
+  top: 0px;
   right: 0px;
 
   border-top: 1px solid var(--accent-color);
@@ -43,7 +43,7 @@
 }
 
 .header::after {
-  bottom: 25px;
+  bottom: 20px;
   left: 0px;
 
   border-bottom: 1px solid var(--accent-color);
@@ -52,14 +52,16 @@
 
 .header__theme-menu {
   grid-row: 1;
-  align-self: end;
+  align-self: center;
   grid-column: 1 / -1;
   justify-self: end;
 }
 
 .header__title {
   grid-row: 2;
+  padding-bottom: 20px;
   font-weight: bold;
+  line-height: 85%;
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   color: var(--text-color);
   text-shadow: 4px 4px 0 var(--accent-color);
@@ -67,9 +69,12 @@
 }
 
 .main-text-wrapper {
+  margin-top: 32px;
   color: var(--text-wrapper-color);
   font-weight: bold;
-
+  font-size: 14pt;
+  word-spacing: -3px;
+  margin-top: 32px;
 }
 
 .bottomside-description p {
@@ -87,9 +92,9 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  top: 25px;
+  top: 0px;
   right: 10px;
-  font-size: 18pt;
+  font-size: 13pt;
   color: var(--accent-color);
 }
 
@@ -122,7 +127,7 @@
   line-height: 18px;
   color: var(--accent-color);
   cursor: pointer;
-    text-transform: uppercase;
+    text-transform: lowercase;
   
 }
 
@@ -137,21 +142,23 @@
 
 .info-section {
   display: grid;
-color: var(--accent-color);
-margin-top: 50px;
+  color: var(--accent-color);
+  margin-top: 29px;
+  word-spacing: -4px;
 }
 
 .info-section__title { 
   font-size: 14pt;
-  margin-bottom: 0;
 }
 
 .card {
-  margin-top: 10px;
+  margin-top: 21px;
 }
 
 .card__title {
-  margin-top: 20px;
+  /* margin-top: 11px; */
+  letter-spacing: 1px;
+
   font-size: 12pt;
   color: var(--text-wrapper-color);
   background-color: var(--accent-color);
@@ -159,9 +166,9 @@ margin-top: 50px;
 }
 
 .card__p {
-  margin-top: 10px;
+  /* margin-top: 10px; */
   color: var(--text-card-color);
-  font-size: 13pt;
+  font-size: 14pt;
 }
 
 .card__title-light {
@@ -169,4 +176,23 @@ margin-top: 50px;
 }
 .text-shadow {
   text-shadow: 2px 2px 0 var(--accent-color);
+}
+
+
+.causes {
+  margin-top: 51px;
+}
+
+
+.better-than-a-goldfish {
+  margin-top: 59px;
+}
+
+.card__title-cause {
+  margin-top: 21px;
+  font-size: 18px;
+}
+
+.additional_mp {
+  margin-bottom: 32px;
 }
