@@ -1,5 +1,172 @@
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
+/* body {
+  margin: 0;
+} */
+
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 10px;
+  font-family: var(--font-family);
+}
+
+
+.header {
+  position: relative;
+  height: 100vh;
+  min-height: 668px;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr auto 1fr;
+}
+
+.header::before,
+.header::after {
+  content: "";
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.header::before {
+  top: 25px;
+  right: 0px;
+
+  border-top: 1px solid var(--accent-color);
+  border-right: 1px solid var(--accent-color);
+}
+
+.header::after {
+  bottom: 25px;
+  left: 0px;
+
+  border-bottom: 1px solid var(--accent-color);
+  border-left: 1px solid var(--accent-color);
+}
+
+.header__theme-menu {
+  grid-row: 1;
+  align-self: end;
+  grid-column: 1 / -1;
+  justify-self: end;
+}
+
+.header__title {
+  grid-row: 2;
+  font-weight: bold;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  color: var(--text-color);
+  text-shadow: 4px 4px 0 var(--accent-color);
+
+}
+
+.main-text-wrapper {
+  color: var(--text-wrapper-color);
+  font-weight: bold;
+
+}
+
+.bottomside-description p {
+  grid-row: 3;
+    background-color: var(--text-wrapper-bg);
+
+}
+
+.rec {
+  position: relative;
+}
+
+.rec p {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  top: 25px;
+  right: 10px;
+  font-size: 18pt;
+  color: var(--accent-color);
+}
+
+.rec p::after{
+  content: "";
+  width: 9px;
+  height: 9px;
+  background-color: currentColor;
+  border-radius: 50%;
+  box-shadow: 0 0 4px 2px currentColor;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.header__theme-menu-item button {
+  width: 70px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  font-family: inherit;
+  font-size: 18px;
+  line-height: 18px;
+  color: var(--accent-color);
+  cursor: pointer;
+    text-transform: uppercase;
+  
+}
+
+.header__theme-menu-item button:active {
+  border-color: currentColor;
+
+}
+.header__theme-menu-item button:hover {
+  border-color: rgb(var(--accent-color) / .4)
+
+}
+
+.info-section {
+  display: grid;
+color: var(--accent-color);
+margin-top: 50px;
+}
+
+.info-section__title { 
+  font-size: 14pt;
+  margin-bottom: 0;
+}
+
+.card {
+  margin-top: 10px;
+}
+
+.card__title {
+  margin-top: 20px;
+  font-size: 12pt;
+  color: var(--text-wrapper-color);
+  background-color: var(--accent-color);
+  
+}
+
+.card__p {
+  margin-top: 10px;
+  color: var(--text-card-color);
+  font-size: 13pt;
+}
+
+.card__title-light {
+  font-weight: lighter;
+}
+.text-shadow {
+  text-shadow: 2px 2px 0 var(--accent-color);
 }
