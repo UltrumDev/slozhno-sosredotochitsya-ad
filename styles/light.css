@@ -10,11 +10,25 @@
     чем стили в медиазапросе предпочтений пользователя
   */
   --bg-img: url('../images/cover-image-light.png');
+  --bg-color: #fff1f7;
+
   --accent-color: #ff8dcb;
-  --text-color: #FFC2E6;
+  --text-color: #ffc2e6;
   --text-wrapper-color: #353430;
   --text-wrapper-bg: var(--accent-color);
+  --text-card-color: #353430;
 
+}
+@media (prefers-color-scheme: light) {
+  :root:not(.theme-dark) .page {
+    --accent-color: #ff8dcb;
+    --text-color: #ffc2e6;
+    --text-card-color: #353430;
+    --text-wrapper-color: #353430;
+    --text-wrapper-bg: #ff8dcb;
+
+    background-image: url("../images/cover-image-light.png");
+  }
 }
 
 .theme-light .page {
@@ -34,4 +48,12 @@
 .theme-light .header::after {
   border-bottom: 1px solid var(--text-wrapper-color);
   border-left: 1px solid var(--text-wrapper-color);
+}
+
+.theme-light .info-section__title {
+  color: var(--text-wrapper-color);
+}
+.theme-light .card__p {
+  color: var(--text-wrapper-color);
+  
 }

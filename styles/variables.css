@@ -5,4 +5,12 @@
 
 :root {
   --font-family: 'IBM Plex mono', sans-serif;
+  
+  --bg-img: url('../images/cover-image-dark.png');
+  --bg-color: #000028;
+  --accent-color: #ff0070;
+  --text-color: #db00ff;
+  --text-wrapper-color: #000028;
+  --text-wrapper-bg: var(--accent-color);
+  --text-card-color: #f1b2ce;
 }
